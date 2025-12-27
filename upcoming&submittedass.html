@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Assignments</title>
+  <style>
+    body{
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  color: #333;
+        
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #444;
+      margin-bottom: 30px;
+    }
+
+    .section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      margin-bottom: 40px;
+      padding: 20px;
+    }
+
+    .assignment {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .assignment:last-child {
+      border-bottom: none;
+    }
+
+    .title {
+      font-weight: 600;
+    }
+
+    .due {
+      font-size: 0.9em;
+      color: #888;
+    }
+
+    .status {
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 0.85em;
+      font-weight: 500;
+    }
+
+    .upcoming {
+      background-color: #e0f7fa;
+      color: #00796b;
+    }
+
+    .submitted {
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>📚 Student Assignments</h2>
+
+    <div class="section">
+    <a href="studentcourse.html" style="text-decoration: none; color: inherit;">
+      <h3>Upcoming Assignments</h3>
+      <div class="assignment">
+        <div>
+          <div class="title">Math Homeassignment</div>
+          <div class="due">Due: Nov 20, 2025</div>
+        </div>
+        <div class="status upcoming">Submit</div>
+      </div>
+      <div class="assignment">
+        <div>
+          <div class="title">Java script home assignment</div>
+          <div class="due">Due: Nov 25, 2025</div>
+        </div>
+        <div class="status upcoming">Submit</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Submitted Assignments</h3>
+      <div class="assignment">
+        <div>
+          <div class="title">Java home assignment 1</div>
+          <div class="due">Submitted: Nov 10, 2025</div>
+        </div>
+        <div class="status submitted">Submitted</div>
+      </div>
+      <div class="assignment">
+        <div>
+          <div class="title">Html and css project</div>
+          <div class="due">Submitted: Nov 5, 2025</div>
+        </div>
+        <div class="status submitted">Submitted</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

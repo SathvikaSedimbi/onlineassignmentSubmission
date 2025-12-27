@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EduPortal - Student Portal</title>
+  <link rel="stylesheet" href="stylespro.css" />
+</head>
+<body>
+  <nav>
+    <link rel="stylesheet" href="stylespro2.css">
+    <div class="logo">📘 EduPortal</div>
+  </nav>
+  <ul>
+    <li> <a href="basepage.html">Home</a></li>
+  </ul>
+  <section class="portal">
+    <h2>Submit Assignment</h2>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" required />
+
+      <label for="title">Assignment Title</label>
+      <input type="text" id="title" required />
+
+      <label for="file">Upload File</label>
+      <input type="file" id="file" required />
+      <button type="button" class="btn" onclick="window.location.href='submitafter.html'">Submit</button>
+</form>
+    </form>
+
+    <h2>Your Grades</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Assignment</th>
+          <th>Grade</th>
+          <th>Feedback</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Java Basics</td>
+          <td>A</td>
+          <td>Excellent logic!</td>
+        </tr>
+        <tr>
+          <td>UI Design</td>
+          <td>B+</td>
+          <td>Great visuals, minor tweaks needed</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>

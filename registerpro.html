@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>EduPortal - Register</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #ff69b4, #00bfff); /* pink-blue gradient */
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+    }
+    .logo { font-weight: bold; font-size: 1.2rem; }
+    nav ul { list-style: none; display: flex; gap: 1rem; }
+    nav ul li a { color: #fff; text-decoration: none; transition: color .3s; }
+    nav ul li a:hover { color: #00bfff; }
+
+    .form-box {
+      max-width: 400px;
+      margin: 2rem auto;
+      background: rgba(255,255,255,0.15);
+      padding: 2rem;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+    }
+
+    h2 { text-align: center; margin-bottom: 1rem; }
+
+    label { display: block; margin-top: 1rem; font-weight: bold; }
+    input, select {
+      width: 100%; padding: 0.6rem; margin-top: 0.3rem;
+      border-radius: 8px; border: none; outline: none;
+      background: rgba(255,255,255,0.2); color: #fff;
+    }
+    input:focus, select:focus {
+      border: 2px solid #00bfff;
+      background: rgba(255,255,255,0.3);
+    }
+
+    .btn {
+      background: linear-gradient(to right, #ff69b4, #00bfff);
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform .3s, box-shadow .3s;
+      margin-top: 1rem;
+      width: 100%;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(255,255,255,0.4);
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">📘 EduPortal</div>
+    <ul><li><a href="basepage.html">Home</a></li></ul>
+  </nav>
+
+  <section class="form-box">
+    <h2>Create Account</h2>
+    <!-- Redirects to student login page after submit -->
+    <form action="loginpageforpro.html" method="post">
+      <label>Name</label>
+      <input type="text" name="name" required />
+
+      <label>Email</label>
+      <input type="email" name="email" required />
+
+      <label>Password</label>
+      <input type="password" name="password" required />
+
+      <label>Role</label>
+      <select name="role">
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+      </select>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </section>
+</body>
+</html>

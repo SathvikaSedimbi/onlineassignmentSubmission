@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submitted Assignments</title>
+  <link rel="stylesheet" href="submissions.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Submitted Assignments</h1>
+
+    <div class="filters">
+      <input type="text" id="searchInput" placeholder="Search by student or title" onkeyup="filterTable()" />
+      <select id="statusFilter" onchange="filterTable()">
+        <option value="">All Status</option>
+        <option value="Pending">Pending</option>
+        <option value="Reviewed">Reviewed</option>
+      </select>
+    </div>
+
+    <table id="assignmentTable">
+  <thead>
+    <tr>
+      <th>Student Name</th>
+      <th>Assignment Title</th>
+      <th>Submission Date</th>
+      <th>Status</th>
+      <th>Download</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Aarav Kumar</td>
+      <td>HTML Basics</td>
+      <td>2025-11-15</td>
+      <td>Pending</td>
+      <td><a href="submissions/aarav-html.pdf" download class="download-btn">Download</a></td>
+    </tr>
+    <tr>
+      <td>Isha Reddy</td>
+      <td>CSS Styling</td>
+      <td>2025-11-16</td>
+      <td>Reviewed</td>
+      <td><a href="submissions/isha-css.pdf" download class="download-btn">Download</a></td>
+    </tr>
+    <tr>
+      <td>Rohan Mehta</td>
+      <td>JavaScript Intro</td>
+      <td>2025-11-17</td>
+      <td>Pending</td>
+      <td><a href="submissions/rohan-js.pdf" download class="download-btn">Download</a></td>
+    </tr>
+<tr>
+            <td>Amrutha</td>
+            <td>HTML project</td>
+            <td>2025-11-15</td>
+            <td>Reviewed</td>
+            <td><a href="submissions/Amrutha-html.pdf" download class="download-btn">Download</a></td>
+        </tr>
+        <tr>
+            <td>Vikshitha</td>
+            <td>JavaScript basics</td>
+            <td>2025-11-16</td>
+            <td>Pending</td>
+            <td><a href="submissions/Vikshitha-js.pdf" download class="download-btn">Download</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    function filterTable() {
+      const searchInput = document.getElementById("searchInput").value.toLowerCase();
+      const statusFilter = document.getElementById("statusFilter").value;
+      const rows = document.querySelectorAll("#assignmentTable tbody tr");
+
+      rows.forEach(row => {
+        const cells = row.querySelectorAll("td");
+        const matchesSearch = cells[0].textContent.toLowerCase().includes(searchInput) ||
+                              cells[1].textContent.toLowerCase().includes(searchInput);
+        const matchesStatus = !statusFilter || cells[3].textContent === statusFilter;
+
+        row.style.display = matchesSearch && matchesStatus ? "" : "none";
+      });
+    }
+  </script>
+</body>
+</html>

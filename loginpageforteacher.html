@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Teacher Login Card</title>
+  <style>
+    :root{
+      --accent1: #f7c8d9; /* soft pink */
+      --accent2: #d7d0f1; /* soft lavender */
+      --card-bg: #ffffff;
+      --text: #222;
+      --muted: #6b6b6b;
+      --btn: #2b78c6;
+    }
+
+    /* page layout */
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #fff 0%, var(--accent1) 45%, var(--accent2) 100%);
+      color:var(--text);
+    }
+
+    /* card */
+    .card{
+      width: min(920px, 95%);
+      display:flex;
+      gap: 0;
+      background: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(30,30,30,0.12);
+      overflow: hidden;
+    }
+
+    /* left side (form) */
+    .card .left{
+      flex: 1 1 560px;
+      padding: 28px 32px;
+    }
+
+    .card h1{
+      margin: 0 0 18px 0;
+      font-size: 28px;
+      letter-spacing: -0.4px;
+    }
+
+    .subtitle{
+      color: var(--muted);
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+
+    .form-row{
+      margin-bottom: 14px;
+    }
+
+    label{
+      display:block;
+      font-size: 13px;
+      color:#333;
+      margin-bottom:6px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    select{
+      width:100%;
+      padding: 10px 12px;
+      border-radius:6px;
+      border: 1px solid #cfcfcf;
+      font-size: 15px;
+      box-sizing: border-box;
+      background: linear-gradient(#fff, #fbfbfb);
+    }
+
+    /* make the row stripes like in your photo (optional) */
+    .form-row:nth-child(odd) input[type="text"],
+    .form-row:nth-child(odd) input[type="password"],
+    .form-row:nth-child(odd) select{
+      background: linear-gradient(#fff, #fff);
+    }
+
+    .actions{
+      margin-top:18px;
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .btn{
+      padding: 9px 16px;
+      border-radius:8px;
+      border: none;
+      background: var(--btn);
+      color: #fff;
+      cursor:pointer;
+      font-weight:600;
+      box-shadow: 0 4px 10px rgba(43,120,198,0.18);
+    }
+
+    .btn:active{ transform: translateY(1px); }
+
+    /* right side: decorative or image */
+    .card .right{
+      width: 340px;
+      background: linear-gradient(180deg, rgba(215,208,241,0.9), rgba(247,200,217,0.9));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+
+    .illustration{
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 8px;
+      object-fit: cover;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,0.25);
+    }
+
+    /* responsive */
+    @media (max-width:880px){
+      .card{ flex-direction: column; }
+      .card .right{ width:100%; order: -1; padding:12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" role="region" aria-label="Teacher login card">
+    <div class="left">
+      <h1>Teacher Login</h1>
+      <p class="subtitle">Enter your credentials to sign in</p>
+
+      <form>
+        <div class="form-row">
+          <label for="mfca">MFCA Code</label>
+          <input id="mfca" name="mfca" type="text" placeholder="Enter MFCA code">
+        </div>
+
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Full name">
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Select subject</option>
+            <option>Java</option>
+            <option>Web development</option>
+            <option>DTI</option>
+            <option>Java script</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="section">Section</label>
+          <select id="section" name="section">
+            <option value="">Select section</option>
+            <option>7</option>
+            <option>8</option>
+            <option>9</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="Password">
+        </div>
+
+        <div class="actions">
+            
+          <button type="button" class="btn" onclick="window.location.href='teacherprodashboard.html'">Login</button>
+          <small style="color:var(--muted);">Forgot password? Click here.</small>
+        </div>
+      </form>
+    </div>
+
+    
+  </div>
+
+</body>
+</html>

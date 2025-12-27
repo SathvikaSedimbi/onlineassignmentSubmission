@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Dashboard - EduPortal</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #ff69b4, #00bfff);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      transition: opacity 0.5s;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0,0,0,0.3);
+      backdrop-filter: blur(8px);
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.15);
+      padding: 1.5rem;
+      border-radius: 12px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      animation: fadeInUp 0.8s ease;
+    }
+
+    button {
+      background: linear-gradient(to right, #ff69b4, #00bfff);
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform .3s, box-shadow .3s;
+      margin-top: 1rem;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(255,255,255,0.4);
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Teacher Dashboard</h1>
+    <p>Welcome to your assignment management panel</p>
+  </header>
+
+  <main class="dashboard">
+    <div class="card">
+      <h2>View Submitted Assignments</h2>
+      <button id="viewBtn">View Submitted Assignments</button>
+    </div>
+    <div class="card">
+      <h2>Grade Assignments</h2>
+      <button id="gradeBtn">Grade Assignments</button>
+    </div>
+    <div class="card">
+      <h2>Upload New Assignment</h2>
+      <button id="uploadBtn">Upload</button>
+    </div>
+    <div class="card">
+      <h2>Feedback & Reports</h2>
+      <button id="feedbackBtn">View</button>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const viewBtn = document.getElementById("viewBtn");
+      const gradeBtn = document.getElementById("gradeBtn");
+      const uploadBtn = document.getElementById("uploadBtn");
+      const feedbackBtn = document.getElementById("feedbackBtn");
+
+      function goToPage(page) {
+        document.body.style.opacity = 0;
+        setTimeout(() => { window.location.href = page; }, 500);
+      }
+
+      viewBtn.addEventListener("click", () => goToPage("viewsubmissions.html"));
+      gradeBtn.addEventListener("click", () => goToPage("Gradeassignments.html"));
+      uploadBtn.addEventListener("click", () => goToPage("upload new assignment.html"));
+      feedbackBtn.addEventListener("click", () => goToPage("feedback.html"));
+    });
+  </script>
+</body>
+</html>

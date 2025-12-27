@@ -1,0 +1,70 @@
+/* styles.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fefefe, #eaf6ff);
+  color: #333;
+}
+
+.container {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4a90e2;
+  font-size: 28px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 15px;
+}
+
+thead th {
+  background-color: #dbeeff;
+  color: #333;
+  padding: 12px;
+  border-radius: 8px 8px 0 0;
+  font-weight: 600;
+  text-align: left;
+}
+
+tbody tr {
+  background-color: #ffffffdd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+tbody tr:hover {
+  transform: scale(1.01);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+td:last-child {
+  font-weight: bold;
+  color: #4a90e2;
+}
+.download-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: #4a90e2;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #357ab8;
+}

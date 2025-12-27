@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload New Assignment</title>
+  <link rel="stylesheet" href="uploadassignment.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Upload New Assignment</h1>
+    <form>
+      <label for="title">Assignment Title</label>
+      <input type="text" id="title" name="title" required />
+
+      <label for="description">Description</label>
+      <textarea id="description" name="description" rows="4" required></textarea>
+
+      <label for="due">Due Date</label>
+      <input type="date" id="due" name="due" required />
+
+      <label for="file">Upload File</label>
+      <input type="file" id="file" name="file" required />
+
+      <button type="button" onclick="showUploadStatus()">Upload</button>
+    </form>
+    <p id="uploadMessage"></p>
+  </div>
+
+  <script>
+    function showUploadStatus() {
+      document.getElementById("uploadMessage").textContent = "Assignment uploaded successfully!";
+      document.getElementById("uploadMessage").style.color = "green";
+      document.getElementById("uploadMessage").style.fontWeight = "bold";
+      document.getElementById("uploadMessage").style.textAlign = "center";
+    }
+  </script>
+</body>
+</html>
